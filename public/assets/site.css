@@ -46,3 +46,82 @@ p{margin:.7rem 0 1rem}
 .disclaimer p{margin:0}
 .copyright{font-size:.8rem;color:var(--ink2);margin:1.2rem 0 0}
 @media(max-width:680px){.header-inner{align-items:flex-start}.nav{gap:.8rem 1rem}.nav a{font-size:.82rem}.hero{grid-template-columns:1fr;gap:1rem;padding:0 0 2rem}.hero-art{min-height:165px;padding:1rem}.hero-art-inner{width:150px}.hero-art-inner span:first-child{font-size:2.7rem}.hero-art-inner span:last-child{font-size:.75rem}.main{padding:2rem 0 3rem}.grid{grid-template-columns:1fr}.panel{padding:1.2rem}}
+
+/* 記事のアイキャッチと要点図 */
+.erabi-cover{display:block;width:100%;height:auto;border-radius:14px;margin:1.1rem 0;aspect-ratio:12/5;object-fit:cover}
+.erabi-visual{margin:1.3rem 0;padding:clamp(.85rem,3vw,1.5rem);border:1px solid #d2e1db;border-left:5px solid #14665a;background:#f2f8f5;border-radius:12px}
+.erabi-visual-t{display:block;font-weight:750;color:#174c44;margin-bottom:.7rem}
+.page-article .erabi-visual ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.55rem}
+.page-article .erabi-visual li{min-width:0;display:grid;grid-template-columns:1.7rem 1fr;align-items:start;column-gap:.55rem;background:white;border-radius:8px;padding:.65rem;margin:0;overflow-wrap:anywhere}
+.erabi-num{background:#14665a;color:white;border-radius:50%;display:inline-grid;place-items:center;width:1.55rem;height:1.55rem;font-size:.85rem}
+.erabi-visual strong{display:block}
+.erabi-card-cover{display:block;width:100%;height:auto;aspect-ratio:12/5;border-radius:10px;margin:0 0 .7rem;object-fit:cover}
+@media(max-width:480px){.erabi-cover,.erabi-card-cover{border-radius:8px}.erabi-visual li{font-size:.98rem}}
+
+.erabi-card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;margin:1rem 0}.erabi-list-card{background:#fff;border:1px solid #d9e6e0;border-radius:12px;padding:.9rem;min-width:0}.erabi-list-card h2,.erabi-list-card h3{font-size:1.12rem;line-height:1.45;margin:.55rem 0}.erabi-list-card .small{margin:0 0 .55rem}.erabi-list-card p:last-child{margin-bottom:0}
+
+/* Keep dates and advertising labels together, with an equal two-line header on each card. */
+.erabi-list-card .erabi-card-meta{display:grid;grid-template-columns:max-content max-content;align-items:baseline;justify-content:space-between;gap:.15rem .6rem;line-height:1.45;font-size:.79rem;margin:0 0 .65rem}
+.erabi-card-category{grid-column:1/-1}
+.erabi-meta-date,.erabi-meta-ad{white-space:nowrap}
+.erabi-meta-ad{padding:0 .42rem;border-radius:4px;background:#eef4f0;color:#314c44}
+.page-article .erabi-quick-lead{margin-bottom:.65rem}
+.page-article .erabi-quick-lead+.erabi-visual{margin-top:.65rem}
+.page-article .erabi-memo{display:grid;gap:.65rem;margin:.85rem 0 1.2rem}
+.page-article .erabi-memo>div{display:grid;grid-template-columns:minmax(8.5rem,1fr) minmax(0,3fr);gap:1rem;background:#f4f8f6;border:1px solid #d8e6df;border-radius:9px;padding:.75rem .9rem}
+.page-article .erabi-memo dt{font-weight:700;color:#174c44}
+.page-article .erabi-memo dd{margin:0;min-width:0}
+@media(max-width:600px){.page-article .erabi-memo>div{grid-template-columns:minmax(0,1fr);gap:.2rem}}
+
+/* Editorial figures: actual reading-order text, arranged as routes or parallel paths. */
+.page-article .erabi-route{box-sizing:border-box;margin:1.15rem 0 1.45rem;padding:clamp(.85rem,2.5vw,1.2rem);border:1px solid #cfdfd7;border-radius:12px;background:#f2f8f5;color:#18304a}
+.erabi-route figcaption{display:flex;gap:.55rem;align-items:flex-start;color:#14594e;font-weight:750;line-height:1.5;margin:0 0 .8rem}
+.erabi-route figcaption svg{flex:none;margin-top:.06rem}
+.erabi-route .erabi-route-question{text-align:center;margin:.55rem 0 .9rem;color:#14594e;font-weight:700}
+.page-article .erabi-route .erabi-route-rail{display:grid;list-style:none;gap:.7rem;margin:0;padding:0}
+.erabi-route--compare .erabi-route-rail{grid-template-columns:repeat(2,minmax(0,1fr))}
+.page-article .erabi-route--flow .erabi-route-rail{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.3rem}
+.page-article .erabi-route .erabi-route-node{margin:0;position:relative;min-width:0;display:grid;align-content:start;gap:.24rem;background:#fff;border:1px solid #cbddd4;border-radius:8px;padding:.65rem .72rem;line-height:1.5}
+.erabi-route--compare .erabi-route-node:first-child{border-top:3px solid #397d70}
+.erabi-route--compare .erabi-route-node:nth-child(2){border-top:3px solid #87619d}
+.erabi-route-label{width:max-content;max-width:100%;padding:.08rem .45rem;background:#e7f3ec;color:#17564a;border-radius:4px;font-size:.78rem;font-weight:700}
+.erabi-route--compare .erabi-route-node:nth-child(2) .erabi-route-label{background:#f0eaf5;color:#513769}
+.erabi-route-node strong{font-size:.99rem}
+.erabi-route-detail{font-size:.9rem;color:#344a5d}
+.erabi-route .erabi-route-foot{margin:.72rem 0 0;color:#3b525f;font-size:.88rem;line-height:1.55}
+.erabi-route--flow .erabi-route-node:not(:last-child)::after{content:"";width:.42rem;height:.42rem;border-top:2px solid #397d70;border-right:2px solid #397d70;position:absolute;left:calc(100% + .33rem);top:50%;transform:translateY(-50%) rotate(45deg)}
+@media(max-width:650px){.page-article .erabi-route--flow .erabi-route-rail,.erabi-route--compare .erabi-route-rail{grid-template-columns:minmax(0,1fr)}.erabi-route--flow .erabi-route-node:not(:last-child)::after{left:50%;top:calc(100% + .26rem);transform:translateX(-50%) rotate(135deg)}.erabi-route .erabi-route-question{text-align:left}}
+
+/* One reading route: key point, visual explanation, example, optional detail. */
+.guide-head{background:linear-gradient(125deg,#0e4f45,#14665a);color:#fff;padding:clamp(1.1rem,4vw,2.35rem);border-radius:16px;margin-bottom:1rem;position:relative;overflow:hidden}
+.guide-head::after{content:'';position:absolute;right:-5rem;top:-9rem;width:18rem;height:18rem;border:1px solid #ffffff33;border-radius:45%;box-shadow:0 0 0 36px #ffffff0d,0 0 0 75px #ffffff0d;pointer-events:none}
+.guide-head h1{color:#fff;font-size:clamp(1.52rem,4vw,2.5rem);line-height:1.42;position:relative;z-index:1;margin:.4rem 0 .72rem;text-wrap:pretty}
+.guide-head p{margin:0;position:relative;z-index:1;color:#e4f6ed}
+.guide-label{font-size:.83rem;letter-spacing:.06em;color:#14594e;font-weight:750}
+.guide-head .guide-label{color:#d7efe2}
+.guide-ad{font-size:.88rem;margin:.55rem 0 1.1rem}
+.guide-index ol{display:flex;flex-wrap:wrap;gap:.42rem;padding:0;list-style:none;margin:.3rem 0}
+.guide-index li{margin:0}.guide-index a{display:block;padding:.3rem .58rem;background:#e9f4ed;border-radius:5px;color:#124d42;font-weight:700}
+.guide-index a:focus-visible,.guide-more summary:focus-visible{outline:3px solid #bc630a;outline-offset:3px}
+.page-article .guide-unit{border-top:1px solid #dbe7df;padding:1.45rem 0 1.25rem;scroll-margin-top:1rem}
+.guide-unit h2{font-size:clamp(1.22rem,3vw,1.62rem);line-height:1.42;margin:0 0 .55rem;display:flex;align-items:flex-start;gap:.6rem;text-wrap:pretty}
+.guide-num{display:inline-grid;place-items:center;min-width:1.95rem;height:1.95rem;padding:0 .24rem;background:#145d50;color:white;border-radius:5px;font-size:.91rem;flex:none;font-variant-numeric:tabular-nums}
+.guide-one{font-size:1rem;line-height:1.68;margin:.4rem 0 .85rem;color:#243d4c}
+.guide-fig{margin:.75rem 0;padding:.86rem;background:#edf6ef;border:1px solid #c9e1d2;border-radius:10px;color:#173d33}
+.guide-fig figcaption{font-size:.84rem;font-weight:750;margin-bottom:.55rem;color:#14594e}
+.page-article .guide-flow{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:1.45rem;list-style:none;margin:0;padding:0}
+.page-article .guide-flow li{position:relative;margin:0;padding:.58rem .7rem;background:#fff;border:1px solid #bcd7c7;border-radius:7px;line-height:1.44;min-width:0}
+.guide-flow b,.guide-flow span{display:block}.guide-flow span{color:#334d45;font-size:.89rem;margin-top:.22rem}
+.guide-flow[data-layout=steps] li:not(:last-child)::after{content:"";position:absolute;top:44%;right:-.9rem;width:.42rem;height:.42rem;border:solid #2c7867;border-width:2px 2px 0 0;transform:rotate(45deg)}
+.guide-flow[data-layout=compare] li:nth-child(2){border-top:3px solid #9a5f30}.guide-flow[data-layout=compare] li:first-child{border-top:3px solid #3a8064}
+.guide-example{background:#fff5e6;border-left:3px solid #a96b37;border-radius:0 7px 7px 0;padding:.6rem .75rem;margin:.74rem 0;color:#492f1e;font-size:.94rem}
+.guide-example b{font-size:.82rem;color:#75451e;display:block;margin-bottom:.1rem}
+.guide-more{margin:.66rem 0 0;color:#344c54;font-size:.95rem}
+.guide-more summary{color:#146053;cursor:pointer;font-weight:650;padding:.26rem 0}
+.guide-more p{margin:.62rem 0}
+.guide-sheet{background:#f5f8f3;border:1px solid #d7e2d4;border-radius:10px;padding:1rem 1.2rem}
+.guide-sheet ol{margin:.6rem 0;padding-left:1.3rem}.guide-sheet li{padding-left:.1rem}
+@media(max-width:610px){.page-article .guide-flow{grid-auto-flow:row;grid-auto-columns:auto;gap:.55rem}.page-article .guide-flow[data-layout=steps]{gap:1.13rem}.guide-flow[data-layout=steps] li:not(:last-child)::after{top:auto;bottom:-.76rem;right:50%;transform:rotate(135deg)}}
+
+.guide-pr-badge{display:inline-block;background:#e4f1e9;color:#124d42;padding:.06rem .43rem;border-radius:4px;margin-right:.24rem;font-size:.82rem;letter-spacing:.03em}
+.guide-head .guide-ad{font-size:.88rem;line-height:1.55;margin:0 0 .72rem;color:#fff}
